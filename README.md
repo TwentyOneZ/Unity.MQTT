@@ -250,4 +250,4 @@ No Inspector, configure o tópico e a lista de features esperadas para análise 
 
 ## Licença
 
-Adicione a sua licença preferida ou mantenha conforme seu projeto.
+Este projeto é licenciado sob a [MIT License](https://opensource.org/licenses/MIT).
