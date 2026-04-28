@@ -17,7 +17,7 @@ Biblioteca MQTT para Unity, compilável em múltiplas plataformas, com suporte a
 
 ## Instalação
 
-1. Copie a pasta `Assets/MQTT` para o seu projeto Unity.
+1. Copie a pasta `Assets/MQTT` e `Assets/Plugins` para o seu projeto Unity.
 2. Adicione o prefab ou crie um `GameObject` vazio e anexe o componente `MQTTManager`.
 3. Configure o endereço do broker, porta, usuário/senha, `clientId` e opções de conexão.
 
@@ -247,6 +247,10 @@ No Inspector, configure o tópico e a lista de features esperadas para análise 
 2. Configure parâmetros de broker e plataforma.
 3. Adicione componentes `MQTTPublisherRaw`, `MQTTPublisherJSON`, `MQTTSubscriberRaw` ou `MQTTSubscriberJSON` a outros GameObjects.
 4. Conecte referências `MQTT Manager` no Inspector ou deixe o componente resolver automaticamente o `MQTTManager` no Awake.
+
+## Scripts de exemplo
+
+Scripts de exemplo podem ser encontrados em `Assets/Scripts`.
 
 ## Licença
 
